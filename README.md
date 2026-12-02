@@ -1,7 +1,7 @@
 # Causal MOT: causal robust biomarker discovery from cancer DNA methylation
 
 Code for the paper **"Causal MOT: Causal Robust Biomarkers Discovery of Cancer DNA Methylation using Multi-outcome RNA Expression Transformation"**
-(A. El-Nabawy, O. Alshabrawy, W. L. Woo; Northumbria University), submitted to *Artificial Intelligence in Medicine*.
+(A. El-Nabawy, O. Alshabrawy, W. L. Woo; Northumbria University).
 
 Causal MoT Bio-miner selects DNA-methylation biomarkers by causal mediation. For each candidate CpG, the expression of its
 target genes is transformed into one supervised outcome (the RNA MoT score), and the CpG is kept only if tissue status acts on
