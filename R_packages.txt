@@ -1,0 +1,7 @@
+R 4.3.3
+glmnet 4.1-8
+biotmle 1.26.0 (Bioconductor)
+drtmle 1.1.2
+SuperLearner
+bnlearn 4.9.1
+limma 3.58.1 (Bioconductor; for checks/limma_check.R)

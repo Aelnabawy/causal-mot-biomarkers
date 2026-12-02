@@ -1,0 +1,11 @@
+# data and results are not versioned
+v4/
+runs/
+geo/
+tcga/
+anno/
+*.npy
+*.pkl
+*.csv
+__pycache__/
+.Rhistory
